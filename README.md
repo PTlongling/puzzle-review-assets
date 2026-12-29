@@ -1,2 +1,4 @@
-# puzzle-review-assets
-Screenshots for the Minecraft-Puzzle review addendum (issue #24 comment)
+﻿# puzzle-review-assets
+
+Source screenshots for the Minecraft-Puzzle review addendum (56b275a).
+
